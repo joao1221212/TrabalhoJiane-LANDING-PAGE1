@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transforme Seu Negócio Agora</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Corpo da página */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #fff;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Seção de introdução com animação de fade de cores */
+        .hero {
+            background-image: url('https://via.placeholder.com/1600x800'); /* Substitua pela sua imagem */
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            position: relative;
+            padding: 20px;
+            animation: fadeBackground 10s infinite alternate; /* Animação de fade de cores */
+        }
+
+        /* Animação de fade de cores */
+        @keyframes fadeBackground {
+            0% {
+                background-color: rgba(0, 0, 0, 0.4);
+            }
+            50% {
+                background-color: rgba(0, 0, 0, 0.6);
+            }
+            100% {
+                background-color: rgba(0, 0, 0, 0.4);
+            }
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+        }
+
+        .hero .content {
+            position: relative;
+            z-index: 1;
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 3.5em;
+            font-weight: bold;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.5em;
+            margin-bottom: 30px;
+            animation: fadeIn 3s ease-out;
+        }
+
+        .hero .cta-button {
+            background-color: #ff5722;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.5em;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+            animation: fadeIn 4s ease-out;
+        }
+
+        .hero .cta-button:hover {
+            background-color: #e64a19;
+        }
+
+        /* Efeito de animação de Fade In */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Seção de Benefícios */
+        .benefits {
+            padding: 60px 20px;
+            background-color: #fff;
+            text-align: center;
+        }
+
+        .benefits h2 {
+            font-size: 2.5em;
+            margin-bottom: 40px;
+        }
+
+        .benefit {
+            width: 30%;
+            margin: 0 auto 20px auto;
+            padding: 20px;
+            background-color: #fafafa;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            display: inline-block;
+            text-align: center;
+        }
+
+        .benefit i {
+            font-size: 3em;
+            color: #ff5722;
+            margin-bottom: 20px;
+        }
+
+        .benefit h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .benefit p {
+            font-size: 1.1em;
+            color: #777;
+        }
+
+        /* Formulário de Captura */
+        .form-section {
+            background-color: #ff5722;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .form-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease-out;
+        }
+
+        .form-section form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .form-section input[type="email"] {
+            width: 350px;
+            padding: 15px;
+            font-size: 1.1em;
+            border-radius: 5px;
+            border: none;
+            margin-bottom: 20px;
+            transition: background-color 0.3s;
+        }
+
+        .form-section input[type="email"]:focus {
+            background-color: #fff;
+            outline: none;
+        }
+
+        .form-section button {
+            background-color: #4caf50;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .form-section button:hover {
+            background-color: #45a049;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Prova Social */
+        .testimonials {
+            background-color: #f8f8f8;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .testimonials h3 {
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .testimonials p {
+            font-size: 1.2em;
+            color: #555;
+        }
+
+        /* Urgência */
+        .urgency {
+            background-color: #ff3b30;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.5em;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Seção de Introdução -->
+    <div class="hero">
+        <div class="content">
+            <h1>Transforme seu negócio agora</h1>
+            <p>Descubra como nossa solução pode aumentar suas vendas e conquistar mais clientes.</p>
+            <a href="#formulario" class="cta-button">Cadastre-se agora</a>
+        </div>
+    </div>
+
+    <!-- Seção de Urgência -->
+    <div class="urgency">
+        <p>Oferta exclusiva por tempo limitado! Cadastre-se agora e aproveite.</p>
+    </div>
+
+    <!-- Seção de Benefícios -->
+    <div class="benefits">
+        <h2>Por que escolher nossa solução?</h2>
+        <div class="benefit">
+            <i class="fas fa-bolt"></i>
+            <h3>Rápido e Eficiente</h3>
+            <p>Resultados rápidos, para você ver a diferença em pouco tempo.</p>
+        </div>
+        <div class="benefit">
+            <i class="fas fa-rocket"></i>
+            <h3>Crescimento Acelerado</h3>
+            <p>Maximize suas vendas e alcance novos patamares rapidamente.</p>
+        </div>
+        <div class="benefit">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Segurança Garantida</h3>
+            <p>Proteja seus dados com a mais alta segurança do mercado.</p>
+        </div>
+    </div>
+
+    <!-- Prova Social -->
+    <div class="testimonials">
+        <h3>O que nossos clientes dizem:</h3>
+        <p>"Essa solução mudou o nosso negócio! As vendas dispararam!" - João Silva, CEO da Empresa X</p>
+    </div>
+
+    <!-- Formulário de Captura -->
+    <div id="formulario" class="form-section">
+        <h2>Inscreva-se e aumente seus resultados agora!</h2>
+        <form action="#" method="POST">
+            <input type="email" placeholder="Digite seu e-mail" required>
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 202
